@@ -2,14 +2,14 @@
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai) 写的几个小插件。
 
-四个插件链路结构：**谁在说（人设卡）→ 记不记得（三档记忆）→ 这句该不该接（读空气）→ 用什么表情（表情库）**。
+四个插件链路结构：**角色扮演（人设卡）→ 记忆库（三档记忆）→ 是否回复（读空气）→ 是否用表情（表情库）**。
 
 | 插件 | 管什么 | 一句话 |
 | --- | --- | --- |
-| [dsh-persona-cards](https://github.com/yingchaoyi/dsh-persona-cards) | 人设卡 | 我是谁、怎么说话。多套人格存着，点「使用」就换个人 |
+| [dsh-persona-cards](https://github.com/yingchaoyi/dsh-persona-cards) | 人设卡 | 多套人格，点「使用」就换persona |
 | [dsh-memory-tier](https://github.com/yingchaoyi/dsh-memory-tier) | 三档记忆 | 该记的记住，该忘的忘掉，每轮只注入相关的那几条，省 token |
-| [dsh-air-sense](https://github.com/yingchaoyi/dsh-air-sense) | 读空气 | 这条消息值不值得接，不值得就闭嘴——群里的 AI 最招人烦的是每句都接 |
-| [dsh-sticker-vault](https://github.com/yingchaoyi/dsh-sticker-vault) | 表情包库 | 群友的梗图先收着，重复到次数就入库，对喷时按语境捞出来发 |
+| [dsh-air-sense](https://github.com/yingchaoyi/dsh-air-sense) | 读空气 | 是否回复群里消息，判断不值得就不回复 |
+| [dsh-sticker-vault](https://github.com/yingchaoyi/dsh-sticker-vault) | 表情包库 | 自动收录群友高频梗图，按图片出现上下文判断使用实际, 添加描述, 对喷时按语境捞出来发 |
 
 ## 一条群消息的旅程
 
@@ -119,7 +119,7 @@ dsh plugin --profile web add github:yingchaoyi/dsh-sticker-vault
 ---
 
 ## 其他
-- 四个插件之间没有硬依赖：只装 persona-cards 也能用，只是没记忆；只装 air-sense 也能用，只是回的每句话都是默认人格。
+- 四个插件之间没有硬依赖
 
 ## License
 
